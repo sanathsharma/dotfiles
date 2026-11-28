@@ -54,6 +54,7 @@ npx skills@latest add stolinski/s-stack --skill rust-best-practices
 	},
 	"model": "sonnet",
 	"tui": "fullscreen",
-	"autoMemoryEnabled": false
+	"autoMemoryEnabled": false,
+	"outputStyles": "Terse Bullets"
 }
 ```

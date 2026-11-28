@@ -38,6 +38,7 @@ kitty-override.conf
 .claude/
 !.claude/CLAUDE.md
 !.claude/commands
+!.claude/output-styles
 Session.vim
 .bashrc
 .zshrc

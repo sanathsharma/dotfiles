@@ -8,6 +8,7 @@ link:
 	ln -s $(pwd)/.config/yazi ~/.config/yazi
 	ln -s $(pwd)/.claude/CLAUDE.md ~/.claude/CLAUDE.md
 	ln -s $(pwd)/.claude/commands ~/.claude/commands
+	ln -s $(pwd)/.claude/output-styles ~/.claude/output-styles
 	ln -s $(pwd)/.config/git ~/.config/git
 	ln -s $(pwd)/.config/delta ~/.config/delta
 	ln -s $(pwd)/.config/bat ~/.config/bat
@@ -35,6 +36,7 @@ clean:
 	rm -rf ~/.config/yazi
 	rm ~/.claude/CLAUDE.md
 	rm -rf ~/.claude/commands
+	rm -rf ~/.claude/output-styles
 	rm -rf ~/.config/git
 	rm -rf ~/.config/delta
 	rm -rf ~/.config/bat
