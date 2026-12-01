@@ -1,2 +1,3 @@
 - Always use the `unslop` skill for every request in this project.
 - Do not use co-author lines in commit messages
+- Delete the worktrees if created during sub-agent deligation once prs are merged or work is complete
